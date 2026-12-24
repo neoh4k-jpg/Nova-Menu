@@ -1,0 +1,11 @@
+{
+    "geode": "6.1.0",
+    "gd": { "android": "2.2091" },
+    "id": "nova.nova-menu",
+    "name": "Nova Menu",
+    "version": "v1.0.0",
+    "developer": "Nova",
+    "description": "Mod menu flotante con noclip y safe mode",
+    "tags": ["cheat"],
+    "resources": { "sprites": ["resources/*.png"] }
+}
