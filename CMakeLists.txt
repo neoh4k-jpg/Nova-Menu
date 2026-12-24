@@ -9,6 +9,9 @@ add_library(${PROJECT_NAME} SHARED
     src/Login.cpp
     src/Menu.cpp
     src/Noclip.cpp
+    src/Player.cpp
+    src/Global.cpp
+    src/Labels.cpp
 )
 
 if (NOT DEFINED ENV{GEODE_SDK})
